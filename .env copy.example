@@ -1,0 +1,9 @@
+# Shopify Storefront API
+EXPO_PUBLIC_SHOPIFY_DOMAIN=your-store.myshopify.com
+EXPO_PUBLIC_SHOPIFY_STOREFRONT_TOKEN=your_storefront_public_access_token
+
+# Custom API (your Vercel / Cloudflare Worker backend)
+EXPO_PUBLIC_API_BASE_URL=https://your-api.vercel.app
+
+# Intercom (optional — add to app.json plugins if using native SDK)
+# EXPO_PUBLIC_INTERCOM_APP_ID=your_intercom_app_id
